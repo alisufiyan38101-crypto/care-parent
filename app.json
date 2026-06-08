@@ -1,0 +1,96 @@
+﻿{
+  "expo": {
+    "name": "DoulaLink Care Management",
+    "slug": "care-parent-chat",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "care-parent-chat",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "icon": "./assets/images/icon.png",
+    "splash": {
+      "image": "./assets/images/splash.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#6D28D9"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.alisufiyan01.careparentchat",
+      "icon": "./assets/images/icon.png"
+    },
+    "android": {
+      "edgeToEdgeEnabled": true,
+      "package": "com.alisufiyan01.careparentchat",
+      "softwareKeyboardLayoutMode": "pan",
+      "navigationBarColor": "#ffffff",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#6D28D9"
+      },
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "data": [
+            {
+              "scheme": "https",
+              "host": "*.workers.dev",
+              "pathPrefix": "/"
+            }
+          ],
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ]
+        },
+        {
+          "action": "VIEW",
+          "data": [
+            {
+              "scheme": "care-parent-chat"
+            }
+          ],
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ]
+        }
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/icon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow DoulaLink to access your photos to share images in chat.",
+          "cameraPermission": "Allow DoulaLink to use your camera to take photos for chat."
+        }
+      ],
+      [
+        "expo-document-picker",
+        {
+          "iCloudContainerEnvironment": "Production"
+        }
+      ],
+      "expo-secure-store",
+      "expo-video"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "runtimeVersion": {
+      "policy": "sdkVersion"
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "730901b5-7d58-44b7-bdc8-43be609e6427"
+      }
+    }
+  }
+}
