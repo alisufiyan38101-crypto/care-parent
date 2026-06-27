@@ -1,13 +1,3 @@
-/**
- * components/AddChildModal.js
- *
- * Parent adds a child:
- * 1. Insert into children table
- * 2. Auto-add to each linked professional's clients table
- * 3. Send notification to each professional
- * 4. Refresh AuthContext children list
- */
-
 import React, { useState, useRef, useEffect } from 'react';
 import {
   View, Text, Modal, TextInput, TouchableOpacity,

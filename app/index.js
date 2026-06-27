@@ -10,7 +10,6 @@ export default function Index() {
   const hasRedirected = useRef(false);
 
   useEffect(() => {
-    // Safety fallback — agar 5s baad bhi loading ho toh login pe bhejo
     const timeout = setTimeout(() => {
       if (!hasRedirected.current) {
         router.replace('/(auth)/login');
@@ -21,8 +20,6 @@ export default function Index() {
     if (!loading && !hasRedirected.current) {
       clearTimeout(timeout);
       if (user) {
-        // Dono roles (professional + parent) — summary pe jaao
-        // Summary khud role detect karke sahi dashboard dikhayegi
         router.replace('/(tabs)/summary');
       } else {
         router.replace('/(auth)/login');

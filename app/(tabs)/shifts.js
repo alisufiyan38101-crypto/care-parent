@@ -1,9 +1,4 @@
-/**
- * (tabs)/shifts.js
- * Role-based router:
- *   professional -> Today's Shifts (quick view, links to full calendar)
- *   parent       -> ParentShiftsScreen (full upcoming/history view)
- */
+
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import {
   View, Text, StyleSheet, ScrollView, ActivityIndicator,
